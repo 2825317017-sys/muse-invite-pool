@@ -1,0 +1,13 @@
+name = "muse-invite-pool"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "muse-invite-pool"
+database_id = "274242bb-a7f1-49d9-96e6-ae12251619fc"
